@@ -6,7 +6,7 @@ This page explains how to deploy manually with GitHub Actions.
 
 <img src="https://user-images.githubusercontent.com/1063435/216938369-d1a37070-41f5-44a5-ae72-7c68b3b4ffc6.png" width="600">
 
-2. Name the deploy hook "deploy-main" and add
+2. Name the deploy hook `deploy-main` and add
 
 <img src="https://user-images.githubusercontent.com/1063435/216938573-728827d1-90ea-44f5-99c1-223280f69fa5.png" width="600">
 
