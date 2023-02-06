@@ -1,6 +1,6 @@
 # Prerequirements
 
-You must finish the followings beforehand
+You must finish the followings beforehand.
 
 - [Manual deploy with GitHub Actions](https://github.com/otoyo/astro-notion-blog/wiki/Manual-deploy-with-GitHub-Actions)
 
