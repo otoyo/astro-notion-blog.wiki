@@ -2,8 +2,10 @@
 
 ## EN
 
+- [[Manual deploy with GitHub Actions]]
 - [[Speed up buildings (for persons who has many posts)]]
 
 ## 日本語
 
+- [[GitHub Actions を使った手動デプロイ]]
 - [[ビルドの高速化(記事数が多い人向け)]]
