@@ -4,6 +4,7 @@
 
 - [[Manual deploy with GitHub Actions]]
 - [[Consistent deploy with GitHub Actions]]
+- [[How to set favicon]]
 - [[Automation to create a Pull Request to import commits from the upstream(Fork)]]
 - [[Speed up buildings (for persons who has many posts)]]
 
