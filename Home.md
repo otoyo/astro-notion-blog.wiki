@@ -10,6 +10,7 @@
 - [[How to enable image zooming]]
 - [[Automation to create a Pull Request to import commits from the upstream(Fork)]]
 - [[Speed up buildings (for persons who has many posts)]]
+- [[How to migrate from easy notion blog to astro notion blog]]
 
 ## 日本語
 
@@ -21,3 +22,4 @@
 - [[画像拡大機能を設定する]]
 - [[Fork 元の変更を取り込むための Pull Request 作成の自動化]]
 - [[ビルドの高速化(記事数が多い人向け)]]
+- [[easy notion blog から astro notion blog への移行方法]]
