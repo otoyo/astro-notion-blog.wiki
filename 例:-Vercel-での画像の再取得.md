@@ -1,4 +1,4 @@
-Vercel で SWR を使って画像を取得しなおしたい場合、下記ブランチのコミットを参照してください。
+Vercel で画像を SWR のように取得しなおしたい場合、下記ブランチのコミットを参照してください。
 
 - [example/swr-on-vercel](https://github.com/otoyo/astro-notion-blog/commits/example/swr-on-vercel)
 
