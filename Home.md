@@ -24,4 +24,4 @@
 - [[Fork 元の変更を取り込むための Pull Request 作成の自動化]]
 - [[ビルドの高速化(記事数が多い人向け)]]
 - [[easy notion blog から astro notion blog への移行方法]]
-- [[例: Vercel での画像の SWR]]
+- [[例: Vercel での画像の再取得]]
