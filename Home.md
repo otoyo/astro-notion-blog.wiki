@@ -11,6 +11,7 @@
 - [[Automation to create a Pull Request to import commits from the upstream(Fork)]]
 - [[Speed up buildings (for persons who has many posts)]]
 - [[How to migrate from easy notion blog to astro notion blog]]
+- [[Example: Image SWR on Vercel]]
 
 ## 日本語
 
@@ -23,3 +24,4 @@
 - [[Fork 元の変更を取り込むための Pull Request 作成の自動化]]
 - [[ビルドの高速化(記事数が多い人向け)]]
 - [[easy notion blog から astro notion blog への移行方法]]
+- [[例: Vercel での画像の SWR]]
