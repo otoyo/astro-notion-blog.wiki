@@ -1,4 +1,4 @@
-If you want to refresh images by using SWR on Vercel, you can refer the commits in the following branch.
+If you want to refresh images like SWR on Vercel, you can refer the commits in the following branch.
 
 - [example/swr-on-vercel](https://github.com/otoyo/astro-notion-blog/commits/example/swr-on-vercel)
 
