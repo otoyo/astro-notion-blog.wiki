@@ -9,7 +9,7 @@ This section explains to speed up buildings for persons who has many posts.
 1. Run the following command to generate an access token of Nx Cloud
 
 ```bash
-yarn install && yarn nx g @nrwl/nx-cloud:init
+npm install && npx nx g @nrwl/nx-cloud:init
 ```
 
 2. Note the value of `accessToken` in `nx.json` in the project root
@@ -67,14 +67,14 @@ echo $NX_CLOUD_ACCESS_TOKEN
 12. Run the following command to generate the caches
 
 ```sh
-yarn cache:fetch
+npm run cache:fetch
 ```
 
 13. Run the command again to confirm whether the caches are generated (if the caches are generated properly, the command will be done faster than previous)
   * The caches will be updated automatically if `last_edited_time` of Notion Page are changed so you don't need to run the command after this confirmation
 
 ```sh
-yarn cache:fetch
+npm run cache:fetch
 ```
 
 14. Open Nx Cloud in a browser and confirm whether the result is "Local Cache Hit"
